@@ -1,0 +1,11 @@
+The 5 core features needed to build an MVP for a food delivery app are:
+
+1.  **User Registration & Profile Management:** This allows users to create an account (via email, phone, or social logins), set up their profile, and manage essential information like delivery addresses. It's fundamental for personalized experiences, order history, and repeat business.
+
+2.  **Restaurant & Menu Discovery (with Basic Search):** Users need to browse available restaurants, view their detailed menus, see item descriptions, prices, and potentially images. A basic search functionality (e.g., by restaurant name or broad cuisine type) is essential for users to quickly find what they're looking for.
+
+3.  **Shopping Cart & Order Customization:** This feature enables users to add food items to their cart, adjust quantities, specify any customization options (e.g., "no onions," "extra pepper"), and review their order summary before proceeding to checkout.
+
+4.  **Secure Checkout & Payment Gateway Integration:** Users must have a seamless and secure way to complete their purchase. This includes selecting a saved delivery address, adding new ones, choosing from integrated payment methods (e.g., card payments, mobile money options relevant to Nigeria, and potentially cash on delivery for initial trust-building), and confirming the order.
+
+5.  **Real-time Order Status & Tracking:** Once an order is placed, users need visibility into its journey. This feature provides real-time updates on the order's status (e.g., "Order Confirmed," "Preparing," "On the Way") and, ideally, a map view to track the delivery rider's location, which is crucial for managing expectations in Lagos' dynamic traffic conditions.

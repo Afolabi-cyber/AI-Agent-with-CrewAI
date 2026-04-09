@@ -1,0 +1,32 @@
+STUDENT PERFORMANCE REPORT - SECOND SEMESTER
+
+**Aisha Bello:**
+*   **Scores:** Math: 88, English: 92, Science: 75, History: 80
+*   **Average Score:** 83.75
+*   **Comment:** Aisha is a bright and consistent student, particularly strong in English. A little more focus on Science could elevate her overall performance even further.
+
+**Emeka Okafor:**
+*   **Scores:** Math: 55, English: 60, Science: 48, History: 70
+*   **Average Score:** 58.25
+*   **Comment:** Emeka is struggling in several subjects, especially Science and Math. He needs significant support and encouragement to improve his understanding and performance.
+
+**Fatima Musa:**
+*   **Scores:** Math: 95, English: 89, Science: 91, History: 94
+*   **Average Score:** 92.25
+*   **Comment:** Fatima is an exceptional student with outstanding performance across all subjects. She is a top achiever and a role model for her peers.
+
+**Tunde Adeyemi:**
+*   **Scores:** Math: 40, English: 55, Science: 62, History: 50
+*   **Average Score:** 51.75
+*   **Comment:** Tunde is facing significant challenges, particularly in Math and History. He requires immediate intervention and dedicated help to grasp the fundamental concepts.
+
+**Ngozi Eze:**
+*   **Scores:** Math: 72, English: 78, Science: 80, History: 68
+*   **Average Score:** 74.5
+*   **Comment:** Ngozi is a diligent student with a good understanding of most subjects. With a bit more effort in History, she could achieve even better results.
+
+---
+
+**Top Performing Student:** Fatima Musa (Average Score: 92.25)
+
+**Student Who Needs the Most Help:** Tunde Adeyemi (Average Score: 51.75)

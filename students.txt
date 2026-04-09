@@ -1,0 +1,7 @@
+STUDENT RESULTS - SECOND SEMESTER
+
+Aisha Bello     - Math: 88, English: 92, Science: 75, History: 80
+Emeka Okafor    - Math: 55, English: 60, Science: 48, History: 70
+Fatima Musa     - Math: 95, English: 89, Science: 91, History: 94
+Tunde Adeyemi   - Math: 40, English: 55, Science: 62, History: 50
+Ngozi Eze       - Math: 72, English: 78, Science: 80, History: 68

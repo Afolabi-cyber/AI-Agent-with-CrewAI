@@ -1,0 +1,41 @@
+**Amina Yusuf**
+[Phone Number] | [Email Address] | [LinkedIn Profile URL] | [GitHub Profile URL] | [Portfolio URL (Optional)]
+
+---
+
+### **Summary**
+
+Highly accomplished and results-driven Python Developer with 3 years of progressive experience in designing, developing, and deploying scalable and robust backend solutions. Adept at leveraging advanced Python frameworks and libraries to solve complex problems, optimize system performance, and drive impactful product features. Proven ability to rapidly take on increased responsibility, mentor junior colleagues, and contribute to architectural discussions. Seeking to transition into a Senior Developer role to lead critical projects, innovate with cutting-edge technologies, and foster best practices within a dynamic development team.
+
+### **Skills**
+
+*   **Programming Languages:** Python (Advanced), SQL, JavaScript (Basic)
+*   **Web Frameworks:** Django, Flask, FastAPI
+*   **Databases:** PostgreSQL, MySQL, MongoDB, Redis
+*   **Cloud Platforms:** AWS (EC2, S3, Lambda, RDS, SQS), Docker, Kubernetes (Basic)
+*   **APIs:** RESTful APIs, GraphQL
+*   **Tools & Methodologies:** Git, GitHub, GitLab, Jira, Agile/Scrum, CI/CD, TDD, Pytest, Postman
+*   **Libraries & Technologies:** Pandas, NumPy, Celery, SQLAlchemy, Alembic, OAuth, JWT, Kafka (Basic)
+*   **Operating Systems:** Linux, Windows, macOS
+
+### **Experience**
+
+**Python Developer** | TechInnovate Solutions, Lagos, Nigeria
+*January 2021 – Present*
+
+*   Led the full software development lifecycle for key backend services, from design and development to testing and deployment, using Python, Django, and PostgreSQL.
+*   Designed and implemented highly efficient RESTful APIs that processed over 10,000 requests per minute, supporting critical features for a high-traffic e-commerce platform.
+*   Optimized existing database queries and ORM operations, resulting in a 30% reduction in response times for core application functionalities.
+*   Mentored two junior developers on best coding practices, system design principles, and effective debugging techniques, contributing to their rapid skill development.
+*   Developed and maintained robust data pipelines using Celery and Redis for asynchronous task processing, improving data integrity and system responsiveness.
+*   Successfully migrated legacy microservices to a new FastAPI architecture, enhancing performance by 25% and reducing maintenance overhead.
+*   Collaborated closely with product managers and frontend teams to translate business requirements into technical specifications and deliver user-centric solutions.
+*   Implemented comprehensive unit and integration tests using Pytest, increasing code coverage by 45% and significantly reducing post-deployment bugs.
+
+### **Education**
+
+**Bachelor of Science in Computer Science** | University of Lagos, Lagos, Nigeria
+*September 2017 – November 2020*
+
+*   **Relevant Coursework:** Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Software Engineering, Web Development.
+*   **Final Year Project:** Developed a real-time inventory management system using Django and PostgreSQL.
